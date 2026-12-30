@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Sandy’s Family Grill
 
-# Run and deploy your AI Studio app
+One-page website for a family grill in Owensville, Ohio: menu, story and how to visit.
 
-This contains everything you need to run your app locally.
+<p align="center"><img src="docs/screenshot.png" width="760" alt="Home page of Sandy’s Family Grill"></p>
 
-View your app in AI Studio: https://ai.studio/apps/drive/1UmLs5V5DMgcImSOpkpWMbgtX80BJNV4u
+## Run it
 
-## Run Locally
+You need Node.js 18 or newer.
 
-**Prerequisites:**  Node.js
+```bash
+git clone https://github.com/grey-chair-dev/sandys-family-grill.git
+cd sandys-family-grill
+npm install
+npm run dev
+```
 
+Open <http://localhost:3000>.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+`npm run build` writes the static site to `dist/`, and `npm run preview` serves that build.
+
+## What is in it
+
+One page: hero, menu, story, hours and location.
+
+Built with React, TypeScript and Vite.
